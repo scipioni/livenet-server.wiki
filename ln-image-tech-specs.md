@@ -1,8 +1,7 @@
 Specifiche per il test Livenet
 
+## opzioni
 
-
-opzioni:
 -- list :
 mostra il contenuto di della cartella IMAGES
 
